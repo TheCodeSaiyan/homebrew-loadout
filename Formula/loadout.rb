@@ -3,30 +3,30 @@
 class Loadout < Formula
   desc "Workbench for coding agents: what they're told, know, touch and spend"
   homepage "https://github.com/ntatschner/loadout-cli"
-  version "0.135.1"
+  version "0.135.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.1/loadout-0.135.1-osx-arm64.tar.gz"
-      sha256 "b92d7ff69f7bf7cb79814ab378efa9f7361b6e1b7455934eb97f29b8c4abb4e7"
+      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.2/loadout-0.135.2-osx-arm64.tar.gz"
+      sha256 "d6db5f2d7e6b25291ff430a7ce57b32087ebeb4cae464cc4063d7e60e1449f35"
     end
 
     on_intel do
-      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.1/loadout-0.135.1-osx-x64.tar.gz"
-      sha256 "11e4d29524b640dc1b8fa0e42b18e3673e19e7e9d190558a73d91acc307c439b"
+      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.2/loadout-0.135.2-osx-x64.tar.gz"
+      sha256 "43be6219cd42b8d2c9f1a50e5a4d000a8cfe52ac5476ec9004ea4796d7849b55"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.1/loadout-0.135.1-linux-arm64.tar.gz"
-      sha256 "7f5c27598c11d69032101e50f1d2100b7ba3823ad68886bbb7544153b5d48ea2"
+      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.2/loadout-0.135.2-linux-arm64.tar.gz"
+      sha256 "6cbb70e48bb10adfbbce4cecf1b7fb953aec09d42570f1e2f8d289d99ef266b4"
     end
 
     on_intel do
-      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.1/loadout-0.135.1-linux-x64.tar.gz"
-      sha256 "d77b2d472320ca4a7cec5d9405a7143f5f4e4ebbd0535e2a3bdf407d299caa6b"
+      url "https://github.com/ntatschner/loadout-cli/releases/download/v0.135.2/loadout-0.135.2-linux-x64.tar.gz"
+      sha256 "3f7b71e41d1434289cc6f5ae76342d0f6363a8d377d2a20ffdfa958134f20922"
     end
   end
 
