@@ -1,0 +1,13 @@
+# Who must be asked to review a change.
+#
+# The last matching line wins, so the catch-all comes first and the
+# sensitive paths follow it. Add a co-maintainer's area straight after the
+# catch-all, above the sensitive paths, so it can't override them.
+
+* @ntatschner
+
+# CI, releases and review rules
+/.github/ @ntatschner
+
+# What Homebrew installs on people's machines
+/Formula/ @ntatschner
